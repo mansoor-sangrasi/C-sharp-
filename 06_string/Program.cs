@@ -65,6 +65,7 @@
             userName = userName.Insert(8, "^");
             userName = userName.Insert(9, "$");
             userName = userName.Insert(10, "+");
+            userName = userName.Insert(11, "-");
             Console.WriteLine($"UserName:{userName}");
 
             String firstName = fullName.Substring(0, 7);
