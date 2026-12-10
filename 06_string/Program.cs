@@ -74,6 +74,7 @@
             userName = userName.Insert(16, "T");
             userName = userName.Insert(17, "M");
             userName = userName.Insert(18, "N");
+            userName = userName.Insert(19, "O");
             Console.WriteLine($"UserName:{userName}");
 
             String firstName = fullName.Substring(0, 7);
